@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.8,<7
+PySide6-Addons>=6.8,<7
+Pillow>=11,<13
+
+vosk==0.3.45
